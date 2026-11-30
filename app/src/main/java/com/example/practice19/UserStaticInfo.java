@@ -14,9 +14,9 @@ public class UserStaticInfo {
     }
 
     private void AddUsersInList() {
-        users.add(new User("Иван", "Я устал", 19, 0));
-        users.add(new User("Иван", "Я устал", 19, 1));
-        users.add(new User("Иван", "Я устал", 19, 2));
-        users.add(new User("Иван", "Я устал", 19, 0));
+        users.add(new User("Аглая", "Ловит бабочек", 15, 0));
+        users.add(new User("Джонатан", "Пишет песни", 55, 1));
+        users.add(new User("Пикассо", "Пишет картины", 40, 2));
+        users.add(new User("Наталия", "Отдыхает", 30, 0));
     }
 }

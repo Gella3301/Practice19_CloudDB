@@ -7,7 +7,7 @@
 
     <Button
         android:onClick="Back"
-        android:background="@drawable/ic_baseline_keyboard_backspace_24"
+        android:background="@drawable/baseline_keyboard_backspace_24"
         android:layout_marginLeft="50dp"
         android:layout_marginTop="50dp"
         android:layout_width="50dp"
