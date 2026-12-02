@@ -1,5 +1,8 @@
 plugins {
+    id("com.google.gms.google-services")
     alias(libs.plugins.android.application)
+
+
 }
 
 android {
@@ -20,10 +23,11 @@ android {
 
     buildTypes {
         release {
-            optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
-            }
+//            optimization {
+//                enable = true
+//                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+//            }
+            isMinifyEnabled = false
         }
     }
     compileOptions {
@@ -36,8 +40,12 @@ dependencies {
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
+    implementation(libs.firebase.database)
     implementation(libs.material)
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+
+    implementation("com.google.firebase:firebase-analytics")
 }
