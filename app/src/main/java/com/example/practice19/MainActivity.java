@@ -84,7 +84,18 @@ public class MainActivity extends AppCompatActivity {
         StateTextView.setText(item.getState());
         AgeTextView.setText(String.valueOf(item.getAge()));
     }
+    // Метод для кнопки "Чат" на панели
+    public void OpenChat(View view) {
+        if (users != null && positionActiveUser >= 0 && positionActiveUser < users.size()) {
+            User selectedUser = users.get(positionActiveUser);
 
+            Intent intent = new Intent(this, ChatActivity.class);
+            // Передаём идентификатор собеседника (пока можно передать имя или позицию,
+            // а если добавишь в User поле id — передавай selectedUser.getId())
+            intent.putExtra(ChatActivity.EXTRA_TARGET_USER_ID, selectedUser.getName());
+            startActivity(intent);
+        }
+    }
     private class UserListAdapter extends BaseAdapter {
         @Override
         public int getCount() { return users.size(); }
